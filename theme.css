@@ -1,0 +1,21 @@
+.root { -fx-font-size: 14px; -fx-background-color: #F5F6F8; -fx-accent: #138A8F; }
+.button { -fx-background-color: #6E1423; -fx-text-fill: white; -fx-background-radius: 4; -fx-padding: 8 16; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #8E2033; }
+.button:focused { -fx-border-color: #F2B705; -fx-border-width: 2; }
+.button.quiet { -fx-background-color: #E3E6EA; -fx-text-fill: #222222; }
+.topbar { -fx-background-color: #6E1423; -fx-padding: 12 20; -fx-alignment: center-left; }
+.app-name { -fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold; }
+.app-user { -fx-text-fill: #F2B705; }
+.nav { -fx-background-color: white; -fx-padding: 0 16; }
+.button.tab { -fx-background-color: transparent; -fx-text-fill: #333333; -fx-background-radius: 0; -fx-padding: 12 14; }
+.button.tab.active { -fx-border-color: transparent transparent #138A8F transparent; -fx-border-width: 0 0 3 0; -fx-text-fill: #138A8F; }
+.page { -fx-padding: 24; }
+.page-title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #6E1423; }
+.section { -fx-font-size: 17px; -fx-font-weight: bold; -fx-padding: 12 0 0 0; }
+.name { -fx-font-size: 17px; -fx-font-weight: bold; }
+.card { -fx-background-color: white; -fx-background-radius: 6; -fx-padding: 18; -fx-min-width: 190; }
+.number { -fx-font-size: 36px; -fx-text-fill: #138A8F; -fx-font-weight: bold; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.brand { -fx-background-color: #6E1423; }
+.brand-title { -fx-text-fill: white; -fx-font-size: 26px; -fx-font-weight: bold; }
+.brand-sub { -fx-text-fill: #F2B705; -fx-font-size: 16px; }
